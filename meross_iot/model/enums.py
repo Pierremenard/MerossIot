@@ -154,6 +154,9 @@ class Namespace(Enum):
     # Thermostat / MTS960
     CONTROL_THERMOSTAT_MODEB = 'Appliance.Control.Thermostat.ModeB'
 
+    # Presence sensor / MS600
+    CONTROL_SENSOR_LATESTX = 'Appliance.Control.Sensor.LatestX'
+
 
 def get_or_parse_namespace(namespace: Union[Namespace, str]):
     if isinstance(namespace, str):
